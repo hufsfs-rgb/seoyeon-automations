@@ -1974,5 +1974,12 @@
     "merchant": "나이스인프라주식",
     "amount": 1000.0,
     "date": "2026-11-29"
+  },
+  "dd63c9fe98a478d9628ee723e1fdc9e18939a4180e499ea30dfc451ea225798e": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "지에스칼텍스(주)",
+    "amount": 50000.0,
+    "date": "2026-11-29"
   }
 }
