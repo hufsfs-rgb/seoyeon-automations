@@ -1960,5 +1960,12 @@
     "merchant": "이마트에브리데이",
     "amount": 24840.0,
     "date": "2026-11-28"
+  },
+  "50f1eeeb00bbdcd3c169ea9a50a9c931690db0076265881a926f81ea763b1f6a": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "쿠팡이츠",
+    "amount": 19000.0,
+    "date": "2026-11-29"
   }
 }
