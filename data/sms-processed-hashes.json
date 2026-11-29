@@ -1967,5 +1967,12 @@
     "merchant": "쿠팡이츠",
     "amount": 19000.0,
     "date": "2026-11-29"
+  },
+  "5c2479b05a7c6cf49332be9219c5f40f1fa61cbd3a182e6eeb6d9bcc2d89b9f4": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "나이스인프라주식",
+    "amount": 1000.0,
+    "date": "2026-11-29"
   }
 }
