@@ -1999,5 +1999,12 @@
   "593d6b6cd3c46fe3b79c0f2885cd75482d6d3d37a57361f1a7214571ca225c41": {
     "parsed": false,
     "skipped": "advertisement"
+  },
+  "17b0973be6918a52be0319ed5d533d2608ccc26e7380acb3d81d2da5321e11bf": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "쿠팡",
+    "amount": 386240.0,
+    "date": "2026-12-01"
   }
 }
