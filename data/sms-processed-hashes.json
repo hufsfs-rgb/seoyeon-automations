@@ -2006,5 +2006,9 @@
     "merchant": "쿠팡",
     "amount": 386240.0,
     "date": "2026-12-01"
+  },
+  "b10204e82fa355e25c48aca07ef47c20f28f1fc1ad13c4ee0608817d130cd70c": {
+    "parsed": false,
+    "recorded_at": "2026-12-02"
   }
 }
