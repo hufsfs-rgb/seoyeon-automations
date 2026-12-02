@@ -2010,5 +2010,12 @@
   "b10204e82fa355e25c48aca07ef47c20f28f1fc1ad13c4ee0608817d130cd70c": {
     "parsed": false,
     "recorded_at": "2026-12-02"
+  },
+  "43b45dea6b5cb72bc3c105f224d9b8795ef3032c911dbdf663ab5a8eada8ac55": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "참다온약국",
+    "amount": 35000.0,
+    "date": "2026-12-02"
   }
 }
