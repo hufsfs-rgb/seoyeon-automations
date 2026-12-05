@@ -2049,5 +2049,12 @@
     "merchant": "이마트에브리데이",
     "amount": 9980.0,
     "date": "2026-12-04"
+  },
+  "d67407a1f92d24a8c0b41143e216068a20fcb334d260f97fdb5798a971a2cd6d": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "카카오",
+    "amount": 8690.0,
+    "date": "2026-12-05"
   }
 }
