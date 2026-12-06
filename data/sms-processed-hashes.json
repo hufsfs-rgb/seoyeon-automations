@@ -2091,5 +2091,12 @@
     "merchant": "(주)오이삼계탕",
     "amount": 38000.0,
     "date": "2026-12-06"
+  },
+  "56f9df772e7ceacffafde0289bda03f9be212492a30e9f80401fd3accda95018": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "쿠팡",
+    "amount": 21520.0,
+    "date": "2026-12-06"
   }
 }
