@@ -2116,5 +2116,12 @@
     "merchant": "주식회사아성다이",
     "amount": 5500.0,
     "date": "2026-12-07"
+  },
+  "8811713c806a920e9aeef939f92bb27a1dbe4d9abf8a1e0b22d60f650b13ed82": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "이마트에브리데이",
+    "amount": 23580.0,
+    "date": "2026-12-07"
   }
 }
