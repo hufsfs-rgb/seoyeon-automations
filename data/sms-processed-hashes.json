@@ -2137,5 +2137,9 @@
     "merchant": "코레일유통주",
     "amount": 5500.0,
     "date": "2026-12-08"
+  },
+  "8749782bc88fb18bef932747d9cf229efdef66d699e180b86eefa238ee69d81e": {
+    "parsed": false,
+    "skipped": "advertisement"
   }
 }
