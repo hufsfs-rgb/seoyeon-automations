@@ -2148,5 +2148,12 @@
     "merchant": "코레일유통주식회",
     "amount": 14000.0,
     "date": "2026-12-08"
+  },
+  "16e27be3219bd3ffcaeee6e4d0a2e101e04c75c6ec98796ec7ec097cfe954b70": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "에이치에스홀딩스",
+    "amount": 17000.0,
+    "date": "2026-12-08"
   }
 }
