@@ -2169,5 +2169,9 @@
     "merchant": "삼성화재해상보험",
     "amount": 359670.0,
     "date": "2026-12-09"
+  },
+  "4c52ea3cdf891bc0a5851bb3b2346748d07957a029c2fcc702a8348beccefb68": {
+    "parsed": false,
+    "recorded_at": "2026-12-09"
   }
 }
