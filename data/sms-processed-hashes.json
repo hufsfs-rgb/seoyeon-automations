@@ -2173,5 +2173,12 @@
   "4c52ea3cdf891bc0a5851bb3b2346748d07957a029c2fcc702a8348beccefb68": {
     "parsed": false,
     "recorded_at": "2026-12-09"
+  },
+  "99194bb71a551ee6487abc7eb6495153363cfc56adaee3b40eade58b6c7c6374": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "주식회사유피",
+    "amount": 10000.0,
+    "date": "2026-12-09"
   }
 }
