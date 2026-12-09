@@ -2155,5 +2155,12 @@
     "merchant": "에이치에스홀딩스",
     "amount": 17000.0,
     "date": "2026-12-08"
+  },
+  "2b0c1debc494166aecf0812b447d3fd0c924b0c0d0c011d1e7860f9239babbdd": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "삼성화재해상보험",
+    "amount": 438290.0,
+    "date": "2026-12-09"
   }
 }
