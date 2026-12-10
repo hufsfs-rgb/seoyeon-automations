@@ -2195,5 +2195,12 @@
   "62ebd394dacd7d1cd35e20726dba1fbb020175a396fb813d715df8a39eda67ef": {
     "parsed": false,
     "recorded_at": "2026-12-10"
+  },
+  "6aa1018e22d77d8d98f73becedac198b91d3de14a7da51b6d2c14e91c764b96a": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "이마트에브리데이",
+    "amount": 19760.0,
+    "date": "2026-12-10"
   }
 }
