@@ -2202,5 +2202,9 @@
     "merchant": "이마트에브리데이",
     "amount": 19760.0,
     "date": "2026-12-10"
+  },
+  "fe73500fd0bf095843c6b3737f9c56270640ed4ba1b74e9d292d1a59d7101a31": {
+    "parsed": false,
+    "skipped": "advertisement"
   }
 }
