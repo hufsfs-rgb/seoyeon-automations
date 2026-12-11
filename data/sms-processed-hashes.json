@@ -2206,5 +2206,12 @@
   "fe73500fd0bf095843c6b3737f9c56270640ed4ba1b74e9d292d1a59d7101a31": {
     "parsed": false,
     "skipped": "advertisement"
+  },
+  "39f1557ed484f2883541ef3b997de51a8fa0afcdc298a86416c2a83b6d8e0f0c": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "지에스칼텍스(주)",
+    "amount": 50000.0,
+    "date": "2026-12-11"
   }
 }
