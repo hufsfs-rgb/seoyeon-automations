@@ -2231,5 +2231,12 @@
     "merchant": "삼성카드쇼핑",
     "amount": 15815.0,
     "date": "2026-12-12"
+  },
+  "70778734e177d2d799e364cdb4d8320d0de2010cce1cb12d6991f53f64e247bf": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "삼성카드쇼핑",
+    "amount": 89100.0,
+    "date": "2026-12-12"
   }
 }
