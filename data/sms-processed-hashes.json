@@ -2224,5 +2224,12 @@
   "43a2e820bc50d07d75fb17587cacfebeb3268ef10068ac3f670355537dc0aa91": {
     "parsed": false,
     "recorded_at": "2026-12-12"
+  },
+  "2299f554b77603e217135968bf0c07255020748a566d77c2a686d74cdf2ec5cf": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "삼성카드쇼핑",
+    "amount": 15815.0,
+    "date": "2026-12-12"
   }
 }
