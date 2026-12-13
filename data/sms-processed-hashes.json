@@ -2238,5 +2238,12 @@
     "merchant": "삼성카드쇼핑",
     "amount": 89100.0,
     "date": "2026-12-12"
+  },
+  "031f9fd8c905112931679af4b25ab0f3c9272f3e8f6d75008e7b94dae1ea50c3": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "쿠팡(와우멤버십)",
+    "amount": 7890.0,
+    "date": "2026-12-13"
   }
 }
