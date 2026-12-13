@@ -2245,5 +2245,12 @@
     "merchant": "쿠팡(와우멤버십)",
     "amount": 7890.0,
     "date": "2026-12-13"
+  },
+  "82c8431700e4da1562cb3bddb1ab1e59e662c7efe8d16ee01e4a4bc310193e88": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "선물하기_카카오",
+    "amount": 39000.0,
+    "date": "2026-12-13"
   }
 }
