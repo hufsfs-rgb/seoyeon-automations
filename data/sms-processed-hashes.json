@@ -2259,5 +2259,9 @@
     "merchant": "쿠팡이츠",
     "amount": 18000.0,
     "date": "2026-12-13"
+  },
+  "9b015469da287329676951d8d08da1c811d7ef092c0c4a062843d9c41e009475": {
+    "parsed": false,
+    "skipped": "advertisement"
   }
 }
