@@ -2281,5 +2281,12 @@
     "merchant": "쿠팡",
     "amount": 8920.0,
     "date": "2026-12-15"
+  },
+  "21a0447c70f50d179bfb4e8184c195c9632ba6550a82a268a40eedfcf088e471": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "쿠팡",
+    "amount": 28900.0,
+    "date": "2026-12-16"
   }
 }
