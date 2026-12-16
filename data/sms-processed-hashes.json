@@ -2292,5 +2292,12 @@
   "7d34a7d4b3fa413e1c1f9c8588c2de78fcb8f8b2f78b94e0c20acfbbf41fd66e": {
     "parsed": false,
     "skipped": "advertisement"
+  },
+  "edc9fa9c1b66b4006702f60ef92f8729e36f0ebaf7a11b9c8bd00f4715d42240": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "이마트에브리데이",
+    "amount": 13130.0,
+    "date": "2026-12-16"
   }
 }
