@@ -2321,5 +2321,12 @@
     "merchant": "참다온약국",
     "amount": 7000.0,
     "date": "2026-12-17"
+  },
+  "da115eadb1c7d0f4d829a4ea8dc0d485ad298b852897263924d73a16f462bd43": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "이마트에브리데이",
+    "amount": 22920.0,
+    "date": "2026-12-17"
   }
 }
