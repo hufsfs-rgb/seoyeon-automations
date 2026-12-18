@@ -2336,5 +2336,9 @@
   "4592d7e7f3753166b91d4d624a66baf960b9079a36cd7eea19a406643b3b0580": {
     "parsed": false,
     "recorded_at": "2026-12-18"
+  },
+  "b8025be3d372fdf4c928ddb532af243fbde2cf68f7a5fc6412e686bb658547d1": {
+    "parsed": false,
+    "skipped": "advertisement"
   }
 }
