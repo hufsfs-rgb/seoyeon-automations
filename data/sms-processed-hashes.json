@@ -2354,5 +2354,12 @@
     "merchant": "이마트에브리데이",
     "amount": 9980.0,
     "date": "2026-12-18"
+  },
+  "c84150a17acb85deecf8707278c013cc5ece4f731abcd5dee89b2296cdf38305": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "으뜸플러스안경송",
+    "amount": 63000.0,
+    "date": "2026-12-19"
   }
 }
