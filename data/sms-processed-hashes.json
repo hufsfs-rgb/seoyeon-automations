@@ -2365,5 +2365,12 @@
   "e5446aee52784ce07cb5dba168a5e4f89eeaccdd2864f2977ecb01398586719b": {
     "parsed": false,
     "recorded_at": "2026-12-19"
+  },
+  "43872aa6c39519058dda5304ee21c9af4f4bd2b52a34d66d91f20030dc938fa9": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "이마트에브리",
+    "amount": 15960.0,
+    "date": "2026-12-20"
   }
 }
