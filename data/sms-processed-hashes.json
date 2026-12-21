@@ -2372,5 +2372,9 @@
     "merchant": "이마트에브리",
     "amount": 15960.0,
     "date": "2026-12-20"
+  },
+  "fc01704a5423b4e8c442d290eda5e2d3bffdacae94a3e86f4f35ddaa4bb1b204": {
+    "parsed": false,
+    "skipped": "advertisement"
   }
 }
