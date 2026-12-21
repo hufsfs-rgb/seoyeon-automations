@@ -2376,5 +2376,12 @@
   "fc01704a5423b4e8c442d290eda5e2d3bffdacae94a3e86f4f35ddaa4bb1b204": {
     "parsed": false,
     "skipped": "advertisement"
+  },
+  "fd445b8ea62ef918b6da6f3f405f0c5562ef353ed95ff5e153b5e05261b56777": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "(주)우아한형제들",
+    "amount": 14300.0,
+    "date": "2026-12-21"
   }
 }
