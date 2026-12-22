@@ -2426,5 +2426,12 @@
     "merchant": "성서약국",
     "amount": 83000.0,
     "date": "2026-12-22"
+  },
+  "2e6aaf9e00cb83ee223502f24119fff3815d09bdec19b0c622d4e3062f711e01": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "코레일유통주식회",
+    "amount": 10000.0,
+    "date": "2026-12-22"
   }
 }
