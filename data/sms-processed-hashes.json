@@ -2404,5 +2404,13 @@
     "merchant": "SK통신료(837477)",
     "amount": 94750.0,
     "date": "2026-12-21"
+  },
+  "ebcdd466b279b935528b62008ebf0277c303903aca9ca6c35ec0b8fe414ddecc": {
+    "parsed": true,
+    "card": "hana_overseas",
+    "merchant": "ANTHROPIC* CLAUDE SU",
+    "fx": "USD22.0",
+    "krw_amount": 29332,
+    "date": "2026-12-22"
   }
 }
