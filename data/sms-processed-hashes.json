@@ -2419,5 +2419,12 @@
     "merchant": "송림골가마솥국밥",
     "amount": 20000.0,
     "date": "2026-12-22"
+  },
+  "0a8bc01839787488db1bacaef1624a58e14f5d567c7cd68ffa8e6f2f10ca76a6": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "성서약국",
+    "amount": 83000.0,
+    "date": "2026-12-22"
   }
 }
