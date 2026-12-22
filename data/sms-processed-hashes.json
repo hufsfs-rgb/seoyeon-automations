@@ -2412,5 +2412,12 @@
     "fx": "USD22.0",
     "krw_amount": 29332,
     "date": "2026-12-22"
+  },
+  "dcfef68098e32ae6b26a70ec3c1e5f93752cc65a282e7fc19a673df7a9b959b0": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "송림골가마솥국밥",
+    "amount": 20000.0,
+    "date": "2026-12-22"
   }
 }
