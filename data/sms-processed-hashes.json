@@ -2454,5 +2454,12 @@
     "merchant": "에스케이브로드밴드주식",
     "amount": 42900.0,
     "date": "2026-12-22"
+  },
+  "1ee7067b318ab998aa32b35c1ea45d0ea52af11ff5802a53fbe410437e75b5d5": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "이마트에브리데이",
+    "amount": 20120.0,
+    "date": "2026-12-23"
   }
 }
