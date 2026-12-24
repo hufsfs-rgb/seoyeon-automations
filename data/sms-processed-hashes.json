@@ -2489,5 +2489,9 @@
     "merchant": "신의주정찹쌀순대",
     "amount": 22000.0,
     "date": "2026-12-24"
+  },
+  "6e3eea9db0edfca213c9806e89660090c5a6ffab5eec4803543b0019f6bc10c0": {
+    "parsed": false,
+    "skipped": "advertisement"
   }
 }
