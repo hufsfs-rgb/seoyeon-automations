@@ -2475,5 +2475,12 @@
     "merchant": "에스케이브로드밴드주식",
     "amount": 42900.0,
     "date": "2026-12-22"
+  },
+  "1af360b51b467cac717ebbd2b7c3140bbf98c061e09a310e716a44965427fec3": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "선물하기_카카오",
+    "amount": 94500.0,
+    "date": "2026-12-24"
   }
 }
