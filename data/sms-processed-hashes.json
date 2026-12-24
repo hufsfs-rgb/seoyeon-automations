@@ -2493,5 +2493,12 @@
   "6e3eea9db0edfca213c9806e89660090c5a6ffab5eec4803543b0019f6bc10c0": {
     "parsed": false,
     "skipped": "advertisement"
+  },
+  "feb5c3fa91b0a9b1f8126954e1927b7a1827061997a5e329ae689b5bcce7827f": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "주식회사아성다이",
+    "amount": 2000.0,
+    "date": "2026-12-24"
   }
 }
