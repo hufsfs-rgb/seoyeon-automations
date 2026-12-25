@@ -2521,5 +2521,12 @@
     "merchant": "쿠팡",
     "amount": 9900.0,
     "date": "2026-12-25"
+  },
+  "0a14efa39064e2ce092e159597683fbc14ab31390ba778c09d29ecdf75b26ec4": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "이마트에브리데이",
+    "amount": 44600.0,
+    "date": "2026-12-25"
   }
 }
