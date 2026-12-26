@@ -2549,5 +2549,12 @@
     "merchant": "쿠팡",
     "amount": 55600.0,
     "date": "2026-12-26"
+  },
+  "3acde4ae168b037a0e8e936d3485531c946d522f4f627106a9ecf494813a7a0c": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "양심숙성3일",
+    "amount": 150000.0,
+    "date": "2026-12-26"
   }
 }
