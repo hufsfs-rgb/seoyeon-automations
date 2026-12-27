@@ -2563,5 +2563,9 @@
     "merchant": "월드마크7단지관",
     "amount": 6000.0,
     "date": "2026-12-26"
+  },
+  "37eb3705fbaf65dc0fd8b27302407965fecb5023166c92336d7d5ece74d77df9": {
+    "parsed": false,
+    "recorded_at": "2026-12-27"
   }
 }
