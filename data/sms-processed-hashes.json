@@ -2575,5 +2575,12 @@
   "519481e2f5129abc844b51477d4048299b7b29c683850f951b974ec276e07925": {
     "parsed": false,
     "skipped": "advertisement"
+  },
+  "1451f3615b631cb42c4928cedf1145a64e92a70a3922c00a72a670829dd93e92": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "롯데쇼핑(주)롯데",
+    "amount": 46710.0,
+    "date": "2026-12-29"
   }
 }
