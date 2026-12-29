@@ -2571,5 +2571,9 @@
   "f0c611ea3aace7758e28cebc4290baa638131ca7788185838391f85134d5500e": {
     "parsed": false,
     "recorded_at": "2026-12-29"
+  },
+  "519481e2f5129abc844b51477d4048299b7b29c683850f951b974ec276e07925": {
+    "parsed": false,
+    "skipped": "advertisement"
   }
 }
