@@ -2617,5 +2617,12 @@
     "merchant": "연수점기아오토큐",
     "amount": 535480.0,
     "date": "2026-12-30"
+  },
+  "3f351b0cf0a4adc8d890b1574ba39126fab5dabef97418de2423e460a825d904": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "쿠팡",
+    "amount": 25490.0,
+    "date": "2026-12-30"
   }
 }
