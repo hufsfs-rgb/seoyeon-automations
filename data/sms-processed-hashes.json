@@ -2596,5 +2596,12 @@
     "merchant": "이마트에브리데이",
     "amount": 25830.0,
     "date": "2026-12-29"
+  },
+  "15caaba27134e5af748f5b0bae28b9dc90549e6b46077e0b98df6f6eaf7e6c7f": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "지자체세입금(온",
+    "amount": 172640.0,
+    "date": "2026-12-30"
   }
 }
