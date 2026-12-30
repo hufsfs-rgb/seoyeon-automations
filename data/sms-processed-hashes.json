@@ -2603,5 +2603,12 @@
     "merchant": "지자체세입금(온",
     "amount": 172640.0,
     "date": "2026-12-30"
+  },
+  "4352c8faddefa1b38c9461c155e7449ed06e05020aca51c04da2ebdbede233c5": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "(주)부영주택부영",
+    "amount": 2000.0,
+    "date": "2026-12-30"
   }
 }
