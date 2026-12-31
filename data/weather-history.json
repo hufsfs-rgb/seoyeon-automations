@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-12-17",
-    "temp_c": 5.0,
-    "humidity": 62,
-    "wind_kmph": 27.0
-  },
-  {
     "date": "2026-12-18",
     "temp_c": -1.0,
     "humidity": 58,
@@ -82,5 +76,11 @@
     "temp_c": -1.0,
     "humidity": 72,
     "wind_kmph": 7.0
+  },
+  {
+    "date": "2026-12-31",
+    "temp_c": 1.0,
+    "humidity": 67,
+    "wind_kmph": 4.0
   }
 ]
