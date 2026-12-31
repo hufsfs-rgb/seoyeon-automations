@@ -2631,5 +2631,12 @@
     "merchant": "(유)아웃백스테이",
     "amount": 75280.0,
     "date": "2026-12-31"
+  },
+  "61b30ec3770085a281a7ec8e3e42f73d3f9c4ffc9031ef65bdab03d244f4de02": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "롯데백화점인천점",
+    "amount": 9500.0,
+    "date": "2026-12-31"
   }
 }
