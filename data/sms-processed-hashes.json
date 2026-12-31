@@ -2638,5 +2638,12 @@
     "merchant": "롯데백화점인천점",
     "amount": 9500.0,
     "date": "2026-12-31"
+  },
+  "600246db167427471118fc078801a1a5cccafe6f0fd7b09661c60fd675db6a81": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "쿠팡",
+    "amount": 8590.0,
+    "date": "2026-12-31"
   }
 }
