@@ -2673,5 +2673,12 @@
     "merchant": "별온누리약국",
     "amount": 3600.0,
     "date": "2027-01-01"
+  },
+  "49449519ca4edbfcf949b3fa1cc96c901b664c8d6eff1cdd4b314d9d1c658094": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "이마트에브리데이",
+    "amount": 13160.0,
+    "date": "2027-01-01"
   }
 }
