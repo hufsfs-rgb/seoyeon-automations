@@ -2652,5 +2652,12 @@
     "merchant": "지에스칼텍스(주)",
     "amount": 40000.0,
     "date": "2027-01-01"
+  },
+  "7427fdb4749797dbcff159b0766c88165e5b59a9a50a56d0738db8bf62b4fc71": {
+    "parsed": true,
+    "card": "삼성",
+    "merchant": "롯데쇼핑(주)롯데",
+    "amount": 47210.0,
+    "date": "2027-01-01"
   }
 }
